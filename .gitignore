@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# виртуальные окружения
+.venv/
+venv/
+env/
+
+# результаты экспорта и диаграммы
+*.png
+*.ansi
+out/
+stats*.md
+variant_*.md
+variant_*.csv
+
+# редакторы и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

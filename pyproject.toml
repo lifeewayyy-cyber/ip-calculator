@@ -1,0 +1,14 @@
+[project]
+name = "ipcalc"
+version = "1.0.0"
+description = "Учебный калькулятор IPv4-адресации (ДЗ №3, НИТУ МИСИС)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Бурыгин Н.Д."}]
+[project.optional-dependencies]
+chart = ["matplotlib"]
+[project.scripts]
+ipcalc = "ipcalc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ipcalc*"]
